@@ -23,13 +23,3 @@ python mandlebrot.py
 * **Left Click + Drag:** Rotate the 3D landscape.
 * **Scroll Wheel:** Zoom the camera.
 * **2D Zoom Mode:** Click the button, draw a rectangle on the 2D popup, and close it to update the 3D view.
-EOF
-
-# 2. Add all files to Git
-git add mandlebrot.py README.md
-
-# 3. Create the commit
-git commit -m "Initial commit: Add Mandelbrot script and README"
-
-# 4. Push to GitHub
-git push -u origin main
